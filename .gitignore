@@ -1,0 +1,9 @@
+# Author: VietVunVut (Viet - Nguyen Xuan); GitHub: https://github.com/AIhugART/; Facebook: https://www.facebook.com/xuanviet
+
+.gitignore
+.claude/
+CLAUDE.md
+Fractal_Cognition.code-workspace
+published_documents/.claude/
+published_documents/The_Buddhist_Pramana_Epistemology_Logic_and_Language_RCA_Table.md
+**/desktop.ini
